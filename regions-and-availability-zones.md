@@ -16,7 +16,7 @@ AWS has multiple regions around the world, allowing users to deploy their applic
 
 If most of your customers are in India, you might choose the Mumbai Region to reduce network latency.
 
-![alt text](image.png)
+
 
 ## 2. Availability Zones (AZs)
 
