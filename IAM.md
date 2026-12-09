@@ -167,6 +167,7 @@ IAM is one of the fundamental security services in AWS. It helps manage identiti
 
 Understanding IAM is important before working with services such as EC2, S3, and other AWS resources.
 
+![alt text](<Screenshot From 2026-12-09 22-10-50.png>)
 ---
 
 **Official Documentation:** [AWS IAM User Guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
